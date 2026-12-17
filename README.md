@@ -28,6 +28,13 @@ VITE_BASE44_APP_BASE_URL=https://my-to-do-list-81bfaad7.base44.app
 
 Run the app: `npm run dev`
 
+**Pull request checks**
+
+Pull requests run ESLint, an npm dependency audit, and CodeQL security analysis.
+The npm audit resolves dependencies from `package.json` because this repository
+does not currently commit a lockfile; it fails when vulnerabilities are found.
+CodeQL results require code scanning to be available for the repository.
+
 **Publish your changes**
 
 Open [Base44.com](http://Base44.com) and click on Publish.
